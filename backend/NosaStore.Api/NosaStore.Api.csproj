@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NosaStore.Api</RootNamespace>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.11" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Seed photos and uploaded images are served from /media -->
+    <Content Include="storage\**\*" CopyToPublishDirectory="PreserveNewest" />
+    <Content Remove="storage\uploads\**\*" />
+    <None Include="storage\uploads\.gitkeep" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NosaStore.Api", "NosaStore.Api\NosaStore.Api.csproj", "{4AB1258B-8B01-4C0C-A050-ECB73ADBAD1E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NosaStore.Tests", "NosaStore.Tests\NosaStore.Tests.csproj", "{3D2DF009-8D95-4CF1-8AC4-A026126E6756}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4AB1258B-8B01-4C0C-A050-ECB73ADBAD1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AB1258B-8B01-4C0C-A050-ECB73ADBAD1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AB1258B-8B01-4C0C-A050-ECB73ADBAD1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AB1258B-8B01-4C0C-A050-ECB73ADBAD1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D2DF009-8D95-4CF1-8AC4-A026126E6756}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D2DF009-8D95-4CF1-8AC4-A026126E6756}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D2DF009-8D95-4CF1-8AC4-A026126E6756}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D2DF009-8D95-4CF1-8AC4-A026126E6756}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
